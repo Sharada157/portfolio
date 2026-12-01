@@ -70,10 +70,12 @@
   }
 
   var soundBtn = document.getElementById("sound-btn");
+  var svgMuted = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+  var svgUnmuted = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
   if (soundBtn) {
     soundBtn.onclick = function() {
       soundEnabled = !soundEnabled;
-      soundBtn.textContent = soundEnabled ? "🔊" : "🔇";
+      soundBtn.innerHTML = soundEnabled ? svgUnmuted : svgMuted;
       soundBtn.classList.toggle("active", soundEnabled);
       if (soundEnabled) {
         initAudio();
@@ -151,7 +153,7 @@
     playSound('chime');
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(EMAIL).then(function() {
-        showToast("✓ Copied: " + EMAIL);
+        showToast("Copied to clipboard: " + EMAIL);
       }).catch(function() {
         showToast("Email: " + EMAIL);
       });
@@ -334,7 +336,7 @@
       clearInterval(flowInterval);
       flowInterval = null;
       flowBtns.forEach(function(b) { b.classList.remove('auto-pulse'); });
-      if (flowAutoBtn) flowAutoBtn.textContent = '▶ Auto-Play Pipeline';
+      if (flowAutoBtn) flowAutoBtn.textContent = 'Auto-Play Pipeline';
     }
   }
 
@@ -354,7 +356,7 @@
       if (flowInterval) {
         stopFlowAutoplay();
       } else {
-        flowAutoBtn.textContent = '⏸ Pause Pipeline';
+        flowAutoBtn.textContent = 'Pause Pipeline';
         activateFlowStep((currentFlowIdx + 1) % flowBtns.length);
         flowInterval = setInterval(function() {
           activateFlowStep((currentFlowIdx + 1) % flowBtns.length);
@@ -482,7 +484,7 @@
 
     function drawParticles() {
       ctx.clearRect(0, 0, pWidth, pHeight);
-      var strokeColor = getComputedStyle(root).getPropertyValue('--g2').trim() || '#4ade80';
+      var strokeColor = getComputedStyle(root).getPropertyValue('--g2').trim() || '#22d38a';
 
       // Draw Ripples
       for (var r = ripples.length - 1; r >= 0; r--) {
@@ -639,7 +641,7 @@
     },
     demo: function() {
       window.open("https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/", "_blank", "noopener");
-      return "🚀 Opening SpotifyCares Live Streamlit App:\nhttps://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/";
+      return "Opening SpotifyCares Live Streamlit App:\nhttps://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/";
     },
     streamlit: function() {
       return commands.demo();
@@ -701,7 +703,7 @@
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-      return "✓ Download triggered for Sharada_Y_Kalal_Resume.pdf";
+      return "Download triggered for Sharada_Y_Kalal_Resume.pdf";
     },
     theme: function() {
       var current = root.getAttribute("data-theme") || "dark";
@@ -778,7 +780,7 @@
       repoUrl: "https://github.com/Sharada157/hiver-support-agent",
       repoLabel: "GitHub Repo (hiver-support-agent) ↗",
       liveUrl: "https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/",
-      liveLabel: "🚀 Open Live Streamlit App ↗",
+      liveLabel: "Live Demo (Streamlit) ↗",
       metrics: [
         { label: "LLM-Judge Score", value: "4.83 / 5" },
         { label: "Escalation Recall", value: "0.80" },
@@ -1006,17 +1008,17 @@
   var cmdkActiveIdx = 0;
 
   var cmdkActions = [
-    { label: "🚀 Launch SpotifyCares Live Streamlit App", tag: "LIVE DEMO", run: function() { window.open("https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/", "_blank", "noopener"); } },
-    { label: "📦 GitHub: SpotifyCares AI Agent (hiver-support-agent)", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/hiver-support-agent", "_blank", "noopener"); } },
-    { label: "📦 GitHub: Emergency Evacuation System", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/Emergency-Evacuation-System", "_blank", "noopener"); } },
-    { label: "📦 GitHub: AgriLink Platform (AgriLink-)", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/AgriLink-", "_blank", "noopener"); } },
-    { label: "⚡ Jump to Projects & How They Work", tag: "SECTION", run: function() { document.getElementById('projects').scrollIntoView({ behavior: 'smooth' }); } },
-    { label: "🛠️ Jump to MVIS Timing Architecture", tag: "SECTION", run: function() { document.getElementById('work').scrollIntoView({ behavior: 'smooth' }); } },
-    { label: "📜 Jump to Research & Patent", tag: "SECTION", run: function() { document.getElementById('research').scrollIntoView({ behavior: 'smooth' }); } },
-    { label: "💻 Toggle Interactive AI Terminal", tag: "CLI", run: function() { toggleCLI(); } },
-    { label: "📋 Copy Email (sharadakalal157@gmail.com)", tag: "CONTACT", run: function() { copyEmailAction(); } },
-    { label: "📄 Download Resume PDF", tag: "PDF", run: function() { commands.resume(); } },
-    { label: "◐ Toggle Light / Dark Theme", tag: "UI", run: function() { if (themeBtn) themeBtn.click(); } }
+    { label: "Launch SpotifyCares Live Streamlit App", tag: "LIVE DEMO", run: function() { window.open("https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/", "_blank", "noopener"); } },
+    { label: "GitHub: SpotifyCares AI Agent (hiver-support-agent)", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/hiver-support-agent", "_blank", "noopener"); } },
+    { label: "GitHub: Emergency Evacuation System", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/Emergency-Evacuation-System", "_blank", "noopener"); } },
+    { label: "GitHub: AgriLink Platform (AgriLink-)", tag: "GITHUB", run: function() { window.open("https://github.com/Sharada157/AgriLink-", "_blank", "noopener"); } },
+    { label: "Jump to Projects & Architecture", tag: "SECTION", run: function() { document.getElementById('projects').scrollIntoView({ behavior: 'smooth' }); } },
+    { label: "Jump to MVIS Timing System", tag: "SECTION", run: function() { document.getElementById('work').scrollIntoView({ behavior: 'smooth' }); } },
+    { label: "Jump to Research & Patent", tag: "SECTION", run: function() { document.getElementById('research').scrollIntoView({ behavior: 'smooth' }); } },
+    { label: "Open Interactive Terminal", tag: "CLI", run: function() { toggleCLI(); } },
+    { label: "Copy Email Address (sharadakalal157@gmail.com)", tag: "CONTACT", run: function() { copyEmailAction(); } },
+    { label: "Download Resume PDF", tag: "PDF", run: function() { commands.resume(); } },
+    { label: "Toggle Light / Dark Theme", tag: "THEME", run: function() { if (themeBtn) themeBtn.click(); } }
   ];
 
   function renderCmdkList(query) {
