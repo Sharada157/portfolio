@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Sharada Yallappa Kalal, AI/ML engineer and software developer: real-time computer vision, NLP, RAG, and edge IoT systems.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
+<title>Sharada Yallappa Kalal | AI/ML Engineer & Systems Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="prog"></div>
+<div id="cursor-spotlight"></div>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">
+        <span class="hex">&lt;/&gt;</span>
+        <span>Sharada</span>
+      </a>
+      <div class="links">
+        <a href="#work">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="ib" id="cmdk-btn" title="Quick Search & Launcher (Ctrl+K)" aria-label="Open Command Palette">⌘K</button>
+        <button class="ib" id="sound-btn" title="Toggle audio feedback" aria-label="Toggle audio feedback">🔇</button>
+        <button class="ib" id="cli-nav-btn" title="Open AI Terminal (CLI)" aria-label="Open AI Terminal">💻</button>
+        <button class="ib" id="theme" title="Switch theme" aria-label="Switch between dark and light theme">◐</button>
+        <a class="btn rsm sm" href="Sharada_Y_Kalal_Resume.pdf" target="_blank" rel="noopener" download>Resume</a>
+        <a class="btn p sm" href="#contact">Hire me</a>
+        <button class="ib mobile-menu-btn" id="mobile-menu-btn" title="Menu" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+  <a href="#work">Focus &amp; MVIS Flow</a>
+  <a href="#projects">Projects &amp; Repos</a>
+  <a href="#skills">Skills</a>
+  <a href="#research">Research &amp; Patent</a>
+  <a href="#contact">Contact</a>
+  <a href="Sharada_Y_Kalal_Resume.pdf" target="_blank" rel="noopener" download>📄 Download Resume PDF</a>
+  <a href="https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/" target="_blank" rel="noopener">🚀 Live SpotifyCares App ↗</a>
+  <button type="button" class="btn sm p" id="mobile-cmdk-btn" style="width:100%;justify-content:center;min-height:42px">⌘ Quick Launcher</button>
+</div>
+
+<main id="top" class="wrap">
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <canvas id="bg" aria-hidden="true"></canvas>
+    
+    <div class="avatar-wrapper">
+      <div class="avatar-glow"></div>
+      
+      <!-- Tech HUD floating chips -->
+      <div class="avatar-badge badge-top-right">
+        <span class="badge-icon">🧠</span>
+        <span>AI / ML</span>
+      </div>
+      <div class="avatar-badge badge-bottom-left">
+        <span class="badge-icon">⚡</span>
+        <span>Edge CV</span>
+      </div>
+
+      <div class="avatar-frame" id="avatar-frame" title="Sharada Yallappa Kalal">
+        <!-- Corner brackets for HUD cyber aesthetic -->
+        <span class="hud-corner tl"></span>
+        <span class="hud-corner tr"></span>
+        <span class="hud-corner bl"></span>
+        <span class="hud-corner br"></span>
+        
+        <div class="avatar-inner">
+          <img src="images/profile.jpg" alt="Portrait of Sharada Yallappa Kalal" width="480" height="480" class="profile-img">
+          <div class="img-overlay-glow"></div>
+        </div>
+      </div>
+
+      <div class="status-pill" id="avatar-status" title="Click to copy email">
+        <span class="beacon"></span>
+        <span>Open to work · Bengaluru</span>
+      </div>
+    </div>
+
+    <div class="role" id="role" aria-label="AI/ML Engineer"></div>
+    <h1>Sharada Yallappa Kalal <em>builds</em> AI that ships</h1>
+    <p class="lead">AI/ML engineer and software developer. I build real-time computer vision on edge hardware and language systems grounded in real data, from requirements to production deployment.</p>
+    
+    <div class="btns">
+      <a class="btn p" href="#projects">⚡ Projects &amp; How They Work</a>
+      <a class="btn live" href="https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/" target="_blank" rel="noopener">🚀 Live SpotifyCares App ↗</a>
+      <a class="btn gh" href="https://github.com/Sharada157" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="Sharada_Y_Kalal_Resume.pdf" target="_blank" rel="noopener" download>Resume</a>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+
+    <div class="proof">
+      <div class="proof-item" title="Measured across Patil-I Labs test runs">
+        <b data-n="95" data-s="%">0%</b>
+        <small>detection accuracy in the field</small>
+      </div>
+      <div class="proof-item" title="Centralized Timing Module synchronizing 14 cameras across 12 Jetson boards">
+        <b data-n="12">0</b>
+        <small>Jetson nodes, microsecond sync</small>
+      </div>
+      <div class="proof-item" title="Computer vision dataset curated for railway defects">
+        <b data-n="10000" data-s="+">0</b>
+        <small>annotated training images</small>
+      </div>
+      <div class="proof-item" title="Dayananda Sagar College of Engineering">
+        <b data-n="8.9">0</b>
+        <small>CGPA, graduating 2027</small>
+      </div>
+    </div>
+
+    <div class="mq" aria-hidden="true">
+      <div id="mqi"></div>
+    </div>
+  </div>
+
+  <!-- FOCUS & SYSTEM ARCHITECTURE -->
+  <section id="work">
+    <span class="tag"><span class="tag-dot"></span> Core Engineering Focus</span>
+    <h2>Transforming ideas into high-performance impact</h2>
+    <p class="sub">From 14-camera sensor arrays on railway tracks to retrieval pipelines for customer support, I engineer systems that are benchmarked, fault-tolerant, and ready for production.</p>
+    
+    <div class="bento">
+      <div class="c s4">
+        <div class="ico">CV</div>
+        <h3>Computer Vision & Edge</h3>
+        <p>Custom YOLOv8 architectures trained on 10,000+ annotated frames, optimized with TensorRT to detect hanging components within a strict 150 mm threshold at 80+ FPS.</p>
+        <div class="tags"><span class="tg">YOLOv8</span><span class="tg">Jetson Orin</span><span class="tg">OpenCV</span><span class="tg">TensorRT</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">AI</div>
+        <h3>GenAI, RAG & NLP</h3>
+        <p>Production RAG pipelines with dense embeddings, multi-intent classification, and strict guardrails. Achieved 0.80 recall on safety escalation with zero hallucination leaks.</p>
+        <div class="tags"><span class="tg">Dense Retrieval</span><span class="tg">Groq LLM</span><span class="tg">RAG Guards</span><span class="tg">Embeddings</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">IoT</div>
+        <h3>Edge IoT & Sensor Fusion</h3>
+        <p>Event-driven capture over MQTT, multi-sensor hazard detection, and distributed data pipelines connecting ESP32, Jetson micro-nodes, and central master controllers.</p>
+        <div class="tags"><span class="tg">MQTT</span><span class="tg">ESP32</span><span class="tg">Arduino</span><span class="tg">Sensor Fusion</span></div>
+      </div>
+
+      <!-- Railway flow interactive visualizer -->
+      <div class="c s12">
+        <div class="k">
+          <span>System Architecture · MVIS Railway Timing & Synchronization</span>
+          <span style="font-family:var(--mono);font-size:11px;color:var(--mute)">PATIL-I LABS CENTRAL CONTROLLER FLOW</span>
+        </div>
+        <h3>Deterministic microsecond timing &amp; edge camera synchronization</h3>
+        <div class="flow-toolbar">
+          <p style="max-width:62ch;margin:0">Engineered the MVIS Timing Module at Patil-I Labs running on a Central Controller SBC, computing dynamic trigger intervals from wheel sensors and synchronizing 14 industrial cameras over MQTT.</p>
+          <button class="btn sm" id="flow-autoplay-btn" type="button">▶ Auto-Play Pipeline</button>
+        </div>
+        
+        <div class="flow" role="tablist">
+          <button role="tab" aria-selected="true" aria-pressed="true" data-step="0" data-t="Trackside wheel sensors (WS1/WS2) detect train arrival, measuring speed and acceleration in meters/second before feeding raw hardware pulses to the FPGA.">1. Wheel Sensors (WS)</button>
+          <i>→</i>
+          <button role="tab" aria-selected="false" aria-pressed="false" data-step="1" data-t="FPGA calculates precise wheel passage timestamps and sends deterministic entry and velocity triggers to the Central Controller SBC.">2. FPGA Speed Triggers</button>
+          <i>→</i>
+          <button role="tab" aria-selected="false" aria-pressed="false" data-step="2" data-t="Central Timing Module reads camera configuration files and dynamically computes microsecond exposure and line/frame capture timing intervals per camera based on train velocity.">3. Central Timing Module</button>
+          <i>→</i>
+          <button role="tab" aria-selected="false" aria-pressed="false" data-step="3" data-t="Calculated timing triggers and synchronization packets are dispatched over low-latency MQTT queues to Data Acquisition units across all 12 Jetson boards.">4. MQTT Sync Dispatch</button>
+          <i>→</i>
+          <button role="tab" aria-selected="false" aria-pressed="false" data-step="4" data-t="14 industrial cameras capture distortion-free images while TensorRT YOLOv8 flags hanging components within the 150 mm critical threshold at 95% accuracy.">5. Synchronized Detection</button>
+        </div>
+        <div class="fd" id="fd" aria-live="polite">Trackside wheel sensors (WS1/WS2) detect train arrival, measuring speed and acceleration in meters/second before feeding raw hardware pulses to the FPGA.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS WITH CATEGORY FILTER -->
+  <section id="projects">
+    <span class="tag"><span class="tag-dot"></span> Portfolio Showcase</span>
+    <h2>Featured engineering projects</h2>
+    <p class="sub">Select a category or click any project to view architectural breakdowns, evaluation benchmarks, and live simulators.</p>
+    
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Projects (4)</button>
+      <button class="filter-btn" data-filter="cv">Computer Vision & Edge</button>
+      <button class="filter-btn" data-filter="nlp">GenAI & NLP</button>
+      <button class="filter-btn" data-filter="iot">IoT & Embedded</button>
+      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+    </div>
+
+    <div class="bento" id="projects-grid">
+      <!-- Project 1 -->
+      <div class="c s7 project-card" data-category="nlp">
+        <div>
+          <div class="k">
+            <span>NLP &amp; RAG System · Jul to Sep 2026</span>
+            <a class="live-pill" href="https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/" target="_blank" rel="noopener"><span class="live-dot"></span>LIVE STREAMLIT APP ↗</a>
+          </div>
+          <div class="big">4.83/5</div>
+          <h3>SpotifyCares AI Support Agent</h3>
+          <p>Classifies customer tweets into 7 intents and drafts grounded replies from 4,081 real <code>@SpotifyCares</code> resolutions using dense retrieval. A hybrid rule + LLM guard escalates billing, lockouts, and threats, reaching 0.80 escalation recall on a 200-example golden set.</p>
+
+          <div class="hiw-box">
+            <div class="hiw-head">
+              <span>⚡ How It Works (Click Any Step)</span>
+              <span>RAG + GUARDRAILS</span>
+            </div>
+            <div class="hiw-steps">
+              <button class="hiw-step-btn active" type="button" data-desc="1. Few-shot LLM classifies incoming tweets into 7 support intents (Playback Bug, Account Access, Billing, Outage, Feature Request, Content, Other).">1. Intent (7)</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="2. Dense vector retrieval (all-MiniLM-L6-v2) searches 4,081 historical Spotify support resolution pairs for closest verified fixes.">2. Vector RAG</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="3. Hybrid rule + LLM policy evaluator (decide_escalation_llm) flags billing disputes, lockouts, private DM requests, and angry users.">3. Safety Guard</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="4. Hallucination audit verifies generated claims against retrieved context before drafting the final grounded reply (4.83/5 LLM-judge score).">4. Grounded Reply</button>
+            </div>
+            <div class="hiw-detail">1. Few-shot LLM classifies incoming tweets into 7 support intents (Playback Bug, Account Access, Billing, Outage, Feature Request, Content, Other).</div>
+          </div>
+
+          <div class="tags">
+            <span class="tg">Python</span>
+            <span class="tg">Sentence-Transformers</span>
+            <span class="tg">Groq LLM</span>
+            <span class="tg">Streamlit</span>
+            <span class="tg">RAG Guardrails</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a class="btn sm live" href="https://hiver-support-agent-5viwi89kpcfyrrnrbj9577.streamlit.app/" target="_blank" rel="noopener">🚀 Live Streamlit App ↗</a>
+          <a class="btn sm gh" href="https://github.com/Sharada157/hiver-support-agent" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          <button class="btn sm p deep-dive-btn" data-proj="spotify">Deep Dive Specs</button>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="c s5 project-card" data-category="cv">
+        <div>
+          <div class="k">
+            <span>MVIS · Central Timing Module · 2026 to Present</span>
+            <span class="tg" style="font-size:11px">Patil-I Labs</span>
+          </div>
+          <div class="big">95%</div>
+          <h3>MVIS: Railway Timing &amp; Camera Sync</h3>
+          <p>Engineered the core Timing Module for Patil-I Labs' Machine Vision Inspection System (MVIS). Deployed on the Central Controller SBC, it processes wheel sensor velocity data and dynamically synchronizes 14 cameras across 12 Jetson boards over MQTT.</p>
+
+          <div class="hiw-box">
+            <div class="hiw-head">
+              <span>⚡ How It Works (Click Any Step)</span>
+              <span>MICROSECOND SYNC</span>
+            </div>
+            <div class="hiw-steps">
+              <button class="hiw-step-btn active" type="button" data-desc="1. Trackside Wheel Sensors (WS1/WS2) detect train entry and compute velocity &amp; acceleration (m/s) in real time.">1. Wheel Sensors</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="2. FPGA timestamps wheel passages and forwards deterministic entry &amp; speed triggers to the Central Controller SBC.">2. FPGA Trigger</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="3. Central Timing Module computes microsecond capture &amp; exposure intervals per camera using site config geometry.">3. Timing SBC</button>
+              <span class="hiw-arrow">→</span>
+              <button class="hiw-step-btn" type="button" data-desc="4. MQTT dispatches sync packets to 12 Jetson nodes; TensorRT YOLOv8 flags hanging parts &lt;150 mm at 95% accuracy.">4. MQTT + YOLOv8</button>
+            </div>
+            <div class="hiw-detail">1. Trackside Wheel Sensors (WS1/WS2) detect train entry and compute velocity &amp; acceleration (m/s) in real time.</div>
+          </div>
+
+          <div class="tags">
+            <span class="tg">Timing Module</span>
+            <span class="tg">MQTT</span>
+            <span class="tg">Wheel Sensors</span>
+            <span class="tg">FPGA Triggers</span>
+            <span class="tg">YOLOv8</span>
+            <span class="tg">Jetson Nano</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="btn sm p deep-dive-btn" data-proj="railway">Deep Dive Specs</button>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="c s6 project-card" data-category="iot">
+        <div>
+          <div class="k">
+            <span>IoT + AI · Jan to Jul 2025</span>
+            <span class="pill" style="font-size:10px">Selected for Patent</span>
+          </div>
+          <div class="big" style="color:var(--cyan)">-40%</div>
+          <h3>Emergency Evacuation System</h3>
+          <p>Real-time IoT hazard localization &amp; evacuation platform for stadiums and public venues. Combines ESP32 micro-nodes, environmental sensors, local OLED gate displays, and a seat-based web routing interface with chatbot assistance.</p>
+
+          <div class="hiw-box">
+            <div class="hiw-head">
+              <span>⚡ How It Works (Click Any Step)</span>
+              <span>LOCAL EDGE FUSION</span>
+            </div>
+            <div class="hiw-steps">
+              <button class="hiw-step-btn active" type="button" data-desc="1. ESP32 controllers at each gate continuously sample DHT11 (temp/humidity), BMP180 (pressure), smoke &amp; flame streams locally with zero cloud latency.">1. ESP32 Nodes</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="2. Comparison &amp; sensor-fusion algorithm evaluates live telemetry against safety thresholds (+35% faster responsiveness, 87% confidence).">2. Hazard Fusion</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="3. Dynamic routing calculates safest non-congested exit gates, cutting simulated evacuation time by 40% across 200+ drill participants.">3. Exit Routing</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="4. SSD1306 OLED screens at gates display safest directions while a web interface provides seat-number routing and a live facility chatbot.">4. OLED + Web UI</button>
+            </div>
+            <div class="hiw-detail">1. ESP32 controllers at each gate continuously sample DHT11 (temp/humidity), BMP180 (pressure), smoke &amp; flame streams locally with zero cloud latency.</div>
+          </div>
+
+          <div class="tags">
+            <span class="tg">Python</span>
+            <span class="tg">ESP32</span>
+            <span class="tg">DHT11 / BMP180</span>
+            <span class="tg">SSD1306 OLED</span>
+            <span class="tg">Sensor Fusion</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a class="btn sm gh" href="https://github.com/Sharada157/Emergency-Evacuation-System" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          <button class="btn sm p deep-dive-btn" data-proj="evac">Deep Dive Specs</button>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="c s6 project-card" data-category="fullstack">
+        <div>
+          <div class="k">
+            <span>Full-Stack &amp; ML · Sep 2024 to Jan 2025</span>
+            <span class="tg" style="font-size:11px">Team Lead</span>
+          </div>
+          <div class="big" style="color:var(--g2)">+35%</div>
+          <h3>AgriLink Agricultural Exchange</h3>
+          <p>Farmer-centric full-stack platform connecting agricultural stakeholders with verified equipment certification, direct produce trading, and real-time crop &amp; market forecasting insights that boosted income efficiency by 35%.</p>
+
+          <div class="hiw-box">
+            <div class="hiw-head">
+              <span>⚡ How It Works (Click Any Step)</span>
+              <span>FULL-STACK + ML</span>
+            </div>
+            <div class="hiw-steps">
+              <button class="hiw-step-btn active" type="button" data-desc="1. Built with React / React Router SSR, TypeScript, and TailwindCSS for fast, mobile-friendly access in low-bandwidth rural areas.">1. React SSR UI</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="2. Streamlines agricultural equipment certification and authentic supplier verification so farmers access genuine tools.">2. Equip Verify</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="3. Python + Scikit-learn forecasting services analyze crop &amp; price trends, lifting farmer income efficiency by 35%.">3. ML Forecast</button>
+              <span class="hiw-arrow">→</span>
+              <span class="hiw-step-btn" type="button" data-desc="4. Secure REST APIs, MySQL relational schemas, auth, and crop filtering drove a 50% increase in user engagement over 5 months.">4. Trade &amp; Auth</button>
+            </div>
+            <div class="hiw-detail">1. Built with React / React Router SSR, TypeScript, and TailwindCSS for fast, mobile-friendly access in low-bandwidth rural areas.</div>
+          </div>
+
+          <div class="tags">
+            <span class="tg">React / TypeScript</span>
+            <span class="tg">REST APIs</span>
+            <span class="tg">MySQL</span>
+            <span class="tg">Python</span>
+            <span class="tg">TailwindCSS</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a class="btn sm gh" href="https://github.com/Sharada157/AgriLink-" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          <button class="btn sm p deep-dive-btn" data-proj="agrilink">Deep Dive Specs</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS MATRIX -->
+  <section id="skills">
+    <span class="tag"><span class="tag-dot"></span> Technical Capabilities</span>
+    <h2>Turning complex code into reliable engineering solutions</h2>
+    <p class="sub">Click any highlighted skill tag to filter matching projects in the showcase above.</p>
+    
+    <div class="bento">
+      <div class="c s4">
+        <div class="ico">Py</div>
+        <h3>Programming &amp; Core CS</h3>
+        <p>Python, Java, C++, SQL, Object-Oriented System Design, Data Structures &amp; Algorithms, Memory Management.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="all">Python 3.x</span><span class="tg interactive" data-filter-target="cv">C++</span><span class="tg interactive" data-filter-target="all">Java</span><span class="tg interactive" data-filter-target="fullstack">SQL</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">ML</div>
+        <h3>Machine Learning &amp; CV</h3>
+        <p>Supervised learning, YOLOv8, OpenCV, Scikit-learn, TensorRT, Feature Engineering, Metric Benchmarking.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="cv">YOLOv8</span><span class="tg interactive" data-filter-target="cv">OpenCV</span><span class="tg interactive" data-filter-target="fullstack">Scikit-learn</span><span class="tg interactive" data-filter-target="cv">TensorRT</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">AI</div>
+        <h3>GenAI &amp; NLP Pipelines</h3>
+        <p>RAG architectures, Dense Retrieval, Sentence-Transformers, Groq LLM API, Safety Guardrails, Hallucination Audits.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="nlp">RAG</span><span class="tg interactive" data-filter-target="nlp">Transformers</span><span class="tg interactive" data-filter-target="nlp">Embeddings</span><span class="tg interactive" data-filter-target="nlp">LLM Eval</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">API</div>
+        <h3>Distributed &amp; Backend</h3>
+        <p>REST APIs, MQTT Pub/Sub messaging, MySQL schemas, Hardware Timing &amp; Camera Synchronization, Docker.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="cv">MQTT</span><span class="tg interactive" data-filter-target="fullstack">REST APIs</span><span class="tg interactive" data-filter-target="fullstack">MySQL</span><span class="tg interactive" data-filter-target="cv">Timing Architecture</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">Σ</div>
+        <h3>Data Science &amp; Analytics</h3>
+        <p>Pandas, NumPy, Matplotlib, Jupyter Notebooks, Time-series feature extraction, Golden dataset curation.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="nlp">Pandas</span><span class="tg interactive" data-filter-target="cv">NumPy</span><span class="tg interactive" data-filter-target="nlp">Jupyter</span><span class="tg interactive" data-filter-target="nlp">Golden Set Eval</span></div>
+      </div>
+      
+      <div class="c s4">
+        <div class="ico">UI</div>
+        <h3>Web &amp; Edge Tooling</h3>
+        <p>React.js, Streamlit dashboards, Git version control, Jetson Linux BSP, ESP32 micro-firmware.</p>
+        <div class="tags"><span class="tg interactive" data-filter-target="fullstack">React.js</span><span class="tg interactive" data-filter-target="nlp">Streamlit</span><span class="tg interactive" data-filter-target="iot">ESP32</span><span class="tg interactive" data-filter-target="all">Git</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH, PATENT & EDUCATION -->
+  <section id="research">
+    <span class="tag"><span class="tag-dot"></span> Academic & Research</span>
+    <h2>Patent, publications, and certifications</h2>
+    <p class="sub">Verified innovations, peer-reviewed contributions, and continuous professional development.</p>
+    
+    <div class="bento">
+      <div class="c s6 pub">
+        <span class="pill">Patent</span>
+        <div>
+          <b>IoT-Based Emergency Evacuation System for Stadiums</b>
+          <span class="d">July 2025 · Selected for Patent; full research paper currently under journal peer review. Multi-sensor fusion with automated route calculation.</span>
+        </div>
+      </div>
+      
+      <div class="c s6 pub">
+        <span class="pill">Accepted</span>
+        <div>
+          <b>Secure Library Management System with AI and Mathematical Modelling</b>
+          <span class="d">February 2024 · Accepted at ICCMDSAI-2025 conference. Automated tracking and fraud-prevention using AI modeling.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="row3">
+      <div class="c">
+        <div class="k"><span>2026</span><span class="tg" style="font-size:10px">Scaler Topics</span></div>
+        <h3>Agentic AI Architecture</h3>
+        <p>Autonomous agent memory systems, tool invocation, and decision-tree logic.</p>
+      </div>
+      
+      <div class="c">
+        <div class="k"><span>2026</span><span class="tg" style="font-size:10px">SAP Learning</span></div>
+        <h3>AI Fundamentals</h3>
+        <p>Enterprise AI ethics, core machine learning pipelines, and predictive modeling.</p>
+      </div>
+      
+      <div class="c">
+        <div class="k"><span>2026</span><span class="tg" style="font-size:10px">SAP Learning</span></div>
+        <h3>Computational Thinking with Snap!</h3>
+        <p>Algorithmic decomposition and foundational system architectures.</p>
+      </div>
+    </div>
+
+    <div class="c" style="margin-top:18px">
+      <div class="k">
+        <span>Formal Education</span>
+        <span style="font-family:var(--mono);color:var(--g2)">CGPA: 8.9 / 10.0</span>
+      </div>
+      <h3>Bachelor of Engineering in Computer Science and Engineering</h3>
+      <p style="margin:0;color:var(--mute)">Dayananda Sagar College of Engineering, Bengaluru · 2023 to 2027 · Strong coursework in Distributed Systems, Artificial Intelligence, Operating Systems, Computer Networks, and DBMS.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT & CONNECT -->
+  <section id="contact">
+    <span class="tag"><span class="tag-dot"></span> Let's Connect</span>
+    <h2>Direct contact and collaboration</h2>
+    <p class="sub">Whether you are hiring for an AI/ML role, software engineering internship, or discussing technical research, feel free to reach out directly.</p>
+    
+    <div class="cc">
+      <a href="Sharada_Y_Kalal_Resume.pdf" target="_blank" rel="noopener" download>
+        <span class="ico">CV</span>
+        <span><b>Resume</b><small>Sharada_Y_Kalal_Resume.pdf</small></span>
+      </a>
+      <a href="mailto:sharadakalal157@gmail.com" id="contact-email-link">
+        <span class="ico">@</span>
+        <span><b>Email</b><small>sharadakalal157@gmail.com</small></span>
+      </a>
+      <a href="https://linkedin.com/in/sharada-kalal" target="_blank" rel="noopener">
+        <span class="ico">in</span>
+        <span><b>LinkedIn</b><small>sharada-kalal</small></span>
+      </a>
+      <a href="https://github.com/sharada157" target="_blank" rel="noopener">
+        <span class="ico">GH</span>
+        <span><b>GitHub</b><small>sharada157</small></span>
+      </a>
+    </div>
+
+    <div class="c" style="padding:clamp(24px, 5vw, 56px)">
+      <div class="split">
+        <div>
+          <span class="tag">Immediate Availability</span>
+          <h2 style="font-size:clamp(24px, 3.8vw, 38px)">Let’s build something extraordinary together</h2>
+          <ul class="checks">
+            <li>Software Engineer & AI/ML internships (2026 - 2027)</li>
+            <li>Real-world experience in edge computer vision & RAG systems</li>
+            <li>Based in Bengaluru · Open to hybrid or remote arrangements</li>
+          </ul>
+          <div class="btns">
+            <button class="btn p" id="copy-email-btn">📋 Copy Email Address</button>
+            <a class="btn" href="https://linkedin.com/in/sharada-kalal" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+            <a class="btn" href="https://github.com/sharada157" target="_blank" rel="noopener">GitHub Profile ↗</a>
+          </div>
+        </div>
+
+        <!-- Interactive mail composer with quick template generator -->
+        <form id="mail-form">
+          <input id="form-name" type="text" placeholder="Your Name or Company" aria-label="Your Name or Company" required>
+          <select id="form-subject" aria-label="Topic of Discussion">
+            <option value="Internship / Full-Time Opportunity">💼 Opportunity: AI / Software Role</option>
+            <option value="Research & AI Project Collaboration">🤝 Collaboration: Research / Project</option>
+            <option value="General Technical Inquiry">💬 General Technical Discussion</option>
+          </select>
+          <textarea id="form-msg" rows="5" placeholder="Your message here..." aria-label="Your message" required></textarea>
+          <button class="btn p" type="submit">✉️ Send Message via Email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FLOATING CLI TERMINAL POPUP -->
+<div id="cli-modal" role="dialog" aria-label="Interactive AI Terminal">
+  <div class="cli-header">
+    <div class="cli-dots">
+      <div class="cli-dot red" id="cli-close-btn" title="Close Terminal"></div>
+      <div class="cli-dot yellow" id="cli-clear-btn" title="Clear Terminal"></div>
+      <div class="cli-dot green" title="Terminal Active"></div>
+    </div>
+    <span>sharada@terminal: ~ (type 'help')</span>
+    <button id="cli-close-x" style="cursor:pointer;color:var(--mute)">✕</button>
+  </div>
+  <div class="cli-body" id="cli-output">
+    <div class="cmd-line" style="color:var(--g2)">Welcome to Sharada's Interactive AI Terminal [v2.4]</div>
+    <div class="cmd-output">Type <span style="color:#ffffff;font-weight:700">help</span> to list available commands, or try <span style="color:#ffffff;font-weight:700">skills</span>, <span style="color:#ffffff;font-weight:700">projects</span>, <span style="color:#ffffff;font-weight:700">eval-yolo</span>, or <span style="color:#ffffff;font-weight:700">resume</span>.</div>
+  </div>
+  <div class="cli-input-row">
+    <span class="cli-prompt">&gt;</span>
+    <input type="text" id="cli-input" placeholder="type a command..." autocomplete="off" spellcheck="false">
+  </div>
+</div>
+
+<!-- FLOATING CLI DOCK BUTTON -->
+<button id="cli-toggle-btn" aria-label="Open AI Terminal">
+  <span>&gt;_</span>
+  <span>AI Terminal</span>
+</button>
+
+<!-- PROJECT DEEP DIVE MODAL -->
+<div id="project-modal" role="dialog" aria-modal="true" aria-label="Project Deep Dive">
+  <div class="modal-content">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close modal">✕</button>
+    <div id="modal-body">
+      <!-- Dynamic project details injected by script.js -->
+    </div>
+  </div>
+</div>
+
+<!-- COMMAND PALETTE MODAL (Ctrl+K) -->
+<div id="cmdk-modal" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+  <div class="cmdk-box">
+    <div class="cmdk-input-wrap">
+      <span style="color:var(--g2);font-weight:800">⌘K</span>
+      <input type="text" id="cmdk-input" placeholder="Search projects, GitHub repos, live apps, or actions..." autocomplete="off">
+      <button id="cmdk-close" style="color:var(--mute);font-size:14px" aria-label="Close palette">ESC</button>
+    </div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+    <div class="cmdk-footer">
+      <span>↑↓ Navigate · Enter to Run</span>
+      <span>ESC to Close</span>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Sharada Yallappa Kalal · Bengaluru, India</span>
+    <span>
+      <a href="mailto:sharadakalal157@gmail.com">Email</a> · 
+      <a href="https://linkedin.com/in/sharada-kalal" target="_blank" rel="noopener">LinkedIn</a> · 
+      <a href="https://github.com/sharada157" target="_blank" rel="noopener">GitHub</a> · 
+      <a href="Sharada_Y_Kalal_Resume.pdf" target="_blank" rel="noopener" download>Resume PDF</a>
+    </span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
